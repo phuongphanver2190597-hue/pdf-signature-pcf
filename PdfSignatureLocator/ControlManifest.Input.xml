@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control
+    namespace="Demo"
+    constructor="PdfSignatureLocator"
+    version="0.0.2"
+    display-name-key="PdfSignatureLocator"
+    description-key="PdfSignatureLocator description"
+    control-type="standard">
+
+    <external-service-usage enabled="false" />
+    
+    <property
+      name="sampleProperty"
+      display-name-key="sampleProperty_Display_Key"
+      description-key="sampleProperty_Desc_Key"
+      of-type="SingleLine.Text"
+      usage="bound"
+      required="false" />
+
+    <property
+      name="Page"
+      display-name-key="Page_Display_Key"
+      description-key="Page_Desc_Key"
+      of-type="Whole.None"
+      usage="output"
+      required="false" />
+
+    <property
+      name="X"
+      display-name-key="X_Display_Key"
+      description-key="X_Desc_Key"
+      of-type="Whole.None"
+      usage="output"
+      required="false" />
+
+    <property
+      name="Y"
+      display-name-key="Y_Display_Key"
+      description-key="Y_Desc_Key"
+      of-type="Whole.None"
+      usage="output"
+      required="false" />
+
+    <property
+      name="Width"
+      display-name-key="Width_Display_Key"
+      description-key="Width_Desc_Key"
+      of-type="Whole.None"
+      usage="output"
+      required="false" />
+
+    <property
+      name="Height"
+      display-name-key="Height_Display_Key"
+      description-key="Height_Desc_Key"
+      of-type="Whole.None"
+      usage="output"
+      required="false" />
+
+    <property
+      name="PlacementJson"
+      display-name-key="PlacementJson_Display_Key"
+      description-key="PlacementJson_Desc_Key"
+      of-type="SingleLine.Text"
+      usage="output"
+      required="false" />
+
+    <resources>
+      <code path="index.ts" order="1" />
+    </resources>
+
+    <feature-usage>
+      <uses-feature name="Utility" required="false" />
+    </feature-usage>
+  </control>
+</manifest>
